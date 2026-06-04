@@ -1,0 +1,28 @@
+# Ignorar absolutamente todo por defecto
+*
+
+# Exceptuar carpetas esenciales (pero no su contenido completo)
+!*/
+
+# PERMITIR explícitamente subir archivos de código Python y documentación
+!*.py
+!README.md
+!.gitignore
+
+# Ignorar explícitamente el entorno virtual entero
+venv/
+.venv/
+
+# Ignorar archivos de datos, reportes y temporales de oficina
+*.json
+*.html
+*.pdf
+*.csv
+*.xlsx
+*.xls
+
+# Archivos del sistema u ocultos de Windows/IDEs
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
